@@ -6,8 +6,6 @@ CoetaneousoosenStarved7: https://github.com/CoetaneousoosenStarved7
 CUSERatGH: https://github.com/CUSERatGH
 devinapanda6699: https://github.com/devinapanda6699
 E-privo: https://github.com/E-privo
-engmaryamameen: https://github.com/engmaryamameen
-Git-FED: https://github.com/Git-FED
 insujeon: https://github.com/insujeon
 Ivankilin: https://github.com/Ivankilin
 JadeCong: https://github.com/JadeCong
