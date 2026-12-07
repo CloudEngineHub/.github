@@ -1,5 +1,7 @@
 CloudEngineHub/ai_quant_trade[master]: https://github.com/CloudEngineHub/ai_quant_trade.git
   - ainstainst: https://github.com/ainstainst
+CloudEngineHub/BettaFish[main]: https://github.com/CloudEngineHub/BettaFish.git
+  - ethfun: https://github.com/ethfun
 CloudEngineHub/CodroidApi[main]: https://github.com/CloudEngineHub/CodroidApi.git
   - x6arnau: https://github.com/x6arnau
 CloudEngineHub/daily_stock_analysis[main]: https://github.com/CloudEngineHub/daily_stock_analysis.git
