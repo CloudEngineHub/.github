@@ -1,5 +1,7 @@
 CloudEngineHub/ai_quant_trade[master]: https://github.com/CloudEngineHub/ai_quant_trade.git
   - ainstainst: https://github.com/ainstainst
+CloudEngineHub/awesome-zhuiju-free[main]: https://github.com/CloudEngineHub/awesome-zhuiju-free.git
+  - luochen1975: https://github.com/luochen1975
 CloudEngineHub/BettaFish[main]: https://github.com/CloudEngineHub/BettaFish.git
   - ethfun: https://github.com/ethfun
 CloudEngineHub/CodroidApi[main]: https://github.com/CloudEngineHub/CodroidApi.git
